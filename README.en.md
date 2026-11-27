@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-A Chinese-language skill that helps you state clearly what you want — game requirements, playtest feedback, what you want to see — as a one-page goal for a long-running AI task. It does not prescribe how the AI works: the goal states what you want, what you care about, who judges it, what must not change and when to stop; implementation and verification are delegated to the executor. Drafting requires user confirmation before implementation; it does not authorize publishing.
+A Chinese-language skill that helps you state clearly **what quality bar and player experience you are aiming for** as a one-page goal for a long-running AI task. A goal is not a feature checklist: it puts the quality bar and deal-breaking red lines first, followed by scope, what you care about, who judges it, what must not change, and when to stop; implementation and verification are delegated to the executor. Drafting requires user confirmation before implementation; it does not authorize publishing.
 
 ## Install and use
 
@@ -16,7 +16,7 @@ Use it to draft, review, or condense a long-running game development goal, not f
 
 ## Contents
 
-A single [SKILL.md](skills/game-goal/SKILL.md) plus `agents/openai.yaml` for invocation policy. The test for each line: if the executor cannot know it without asking you, write it; if the executor can judge it well, leave it out. You judge look and feel, tests judge hard metrics; how to build, how much to test and capture is up to the executor.
+A single [SKILL.md](skills/game-goal/SKILL.md) plus `agents/openai.yaml` for invocation policy. The test for each line: if the executor cannot know it without asking you, write it; if the executor can judge it well, leave it out. Scope and specs serve overall quality rather than acting as a checkbox list. You make the final call on look and feel, while the executor is still expected to self-critique and polish against the quality bar and red lines; tests judge hard metrics; how to build, test, and capture is up to the executor.
 
 ## Lessons and changes
 
