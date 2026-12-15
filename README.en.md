@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-A Chinese-language skill that helps you state clearly **what quality bar and player experience you are aiming for** as a one-page goal for a long-running AI task. A goal is not a feature checklist: it puts the quality bar and deal-breaking red lines first, followed by scope, what you care about, who judges it, what must not change, and when to stop; implementation and verification are delegated to the executor. Drafting requires user confirmation before implementation; it does not authorize publishing.
+A Chinese-language skill for drafting, reviewing, and shortening goals for long-running game development tasks. Describe the **player experience, quality bar, and decisions the executor may make**. Approving a draft alone does not authorize development or publication.
 
 ## Install and use
 
@@ -12,11 +12,13 @@ npx skills add Cooperzheng/game-goal --skill game-goal
 
 For manual installation, copy only `skills/game-goal/` into your host's skill directory. Keep repository documentation outside the installation. Existing installations can retain their location; multiple hosts may share one copy through directory links.
 
-Use it to draft, review, or condense a long-running game development goal, not for ordinary plans or small fixes. Verify execution mechanisms and host capabilities when starting the task.
+Try “Use game-goal to review this goal for instructions that could cause an early stop.” Skip the skill for ordinary discussions, small fixes, or simply executing an existing goal.
 
 ## Contents
 
-A single [SKILL.md](skills/game-goal/SKILL.md) plus `agents/openai.yaml` for invocation policy. The test for each line: if the executor cannot know it without asking you, write it; if the executor can judge it well, leave it out. Scope and specs serve overall quality rather than acting as a checkbox list. You make the final call on look and feel, while the executor is still expected to self-critique and polish against the quality bar and red lines; tests judge hard metrics; how to build, test, and capture is up to the executor.
+[SKILL.md](skills/game-goal/SKILL.md) contains the instructions. `agents/openai.yaml` controls invocation. A draft defines quality, scope, evidence, and stopping conditions. A review identifies the wording at issue, its consequences, and a minimal fix. A shorter draft flags any changes in meaning.
+
+For example, an executor authorized to proceed independently can show a sample and keep working. If the sample requires approval, the executor waits before expanding the work. The executor checks and refines the result. You make the final call on look and feel.
 
 ## Lessons and changes
 
