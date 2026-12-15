@@ -4,6 +4,8 @@
 
 A Chinese-language skill that turns game ideas, requirements, and feedback into a brief you can hand to an AI. Describe what players should experience, what quality means to you, and which tradeoffs matter. Leave implementation open.
 
+Goals have no length limit. A clear bug fix may take a few lines. A creative brief can follow players through a scene, exploring what catches their attention, what they choose, and what happens next.
+
 ## Example
 
 You say, “I want players to explore the old town. Keep the signs so people don’t get lost.”
@@ -12,7 +14,9 @@ You say, “I want players to explore the old town. Keep the signs so people don
 
 > I want players to know where the main road leads and still feel curious enough to duck into an alley. When they emerge, they should recognize which part of the main street they’ve reached. Keep the existing signs. If players just spend longer finding their way, we’ve missed the point.
 
-The brief distinguishes curiosity from confusion while leaving the layout and contents of the alleys open.
+> **Suggestion** — On the main street, players hear someone tuning an instrument down an alley. They follow the sound into a courtyard just as a street band strikes its first chord. Across the courtyard, the clock tower they looked up at earlier comes back into view, close enough now to see a crack in its face.
+
+The first paragraph distinguishes curiosity from confusion. The second imagines one way that could feel. Both the band and the tower can change.
 
 ## Use
 
