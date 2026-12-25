@@ -1,0 +1,6 @@
+interface:
+  display_name: "创作愿景与长任务提示词"
+  short_description: "把创意写成有野心的成品目标，明确整体表现、参考分工和验收标准，为执行者留出探索空间。"
+  default_prompt: "用 $game-prompt 先和我对齐体验、品质预期和参考图看点，已明确的不用再问。再写成可用委托。"
+policy:
+  allow_implicit_invocation: true
