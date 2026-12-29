@@ -24,15 +24,25 @@ The first paragraph distinguishes curiosity from confusion. The second imagines 
 - **Review** — “Which sentence is most likely to lead to a different game than the one I have in mind?”
 - **Shorten** — “Cut repeated reminders and preserve the quality bar, deliverables, and permission limits.”
 
-Skip the skill for ordinary discussion, small fixes, or directly executing an existing goal. Approving the text alone does not authorize development or publication.
+Skip the skill for ordinary discussion, small fixes, or directly executing an existing goal. Approving the text alone does not authorize development or publication. If work should pause for approval after a preview, say so in the brief.
 
 ## Install
+
+For complex game briefs, choose [game-prompt](skills/game-prompt/SKILL.md). It separates the player experience from the scope of work and spells out priorities, permissions, team responsibilities, and playtesting. Shorter drafts keep the key tradeoffs. Feedback can still be a single sentence.
+
+```sh
+npx skills add Cooperzheng/game-goal --skill game-prompt
+```
+
+For manual installation, copy the entire `skills/game-prompt/` directory into your host’s skills directory, including the [three examples](skills/game-prompt/references/examples.md).
+
+You can also install the original [game-goal](skills/game-goal/SKILL.md) separately.
 
 ```sh
 npx skills add Cooperzheng/game-goal --skill game-goal
 ```
 
-For manual installation, copy only `skills/game-goal/` into your host’s skills directory. Multiple hosts can share one copy through directory links. [SKILL.md](skills/game-goal/SKILL.md) contains the instructions. `agents/openai.yaml` controls invocation.
+For manual installation of the original skill, copy only `skills/game-goal/` into your host’s skills directory. Multiple hosts can share one copy through directory links. [SKILL.md](skills/game-goal/SKILL.md) contains the instructions. `agents/openai.yaml` controls invocation.
 
 ## Maintenance
 

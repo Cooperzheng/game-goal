@@ -24,15 +24,25 @@ Goal 不设篇幅上限。一个明确的修复目标可以只有几行。创作
 - **审阅**　“这份 Goal 哪句话最容易让人做出和我想象不同的东西？”
 - **精简**　“帮我删掉重复的叮嘱，保留原来的品质、交付和授权要求。”
 
-只需讨论方案、小改游戏或直接执行已有 Goal 时无需调用。确认文稿本身不会授权开发或发布。
+只需讨论方案、小改游戏或直接执行已有 Goal 时无需调用。确认文稿本身不会授权开发或发布。需要先审样再继续时，请在委托中写明。
 
 ## 安装
+
+写复杂游戏制作委托，推荐安装 [game-prompt](skills/game-prompt/SKILL.md)。它把成品体验和制作范围分开写，点明优先级、授权边界、协作和试玩验收。精简时保留关键取舍。短反馈仍可只写一句话。
+
+```sh
+npx skills add Cooperzheng/game-goal --skill game-prompt
+```
+
+手动安装时，将整个 `skills/game-prompt/` 目录复制到宿主的技能目录，保留[三个创作案例](skills/game-prompt/references/examples.md)。
+
+如需原有的 [game-goal](skills/game-goal/SKILL.md)，可单独安装。
 
 ```sh
 npx skills add Cooperzheng/game-goal --skill game-goal
 ```
 
-手动安装只复制 `skills/game-goal/` 到宿主的 Skill 目录。多个宿主可通过目录链接共用一份。[SKILL.md](skills/game-goal/SKILL.md) 包含全部指引，`agents/openai.yaml` 控制调用方式。
+手动安装原版时，复制 `skills/game-goal/` 到宿主的 Skill 目录。多个宿主可通过目录链接共用一份。[SKILL.md](skills/game-goal/SKILL.md) 包含全部指引，`agents/openai.yaml` 控制调用方式。
 
 ## 维护
 
